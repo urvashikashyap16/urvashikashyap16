@@ -22,7 +22,7 @@
 I'm a final-year **Computer Science** student who loves turning ideas into products that run, not just tutorials. I've built an **AI interview coach**, a full **MERN e-commerce store**, and an **AWS cost scanner** that finds wasted cloud spend.
 
 - 💼 Interned as a **Software Engineer at Marrymo**, building a React Native app
-- 🔭 Currently building **SkillMatch**, my major project (as team lead)
+- 🔭 Leading a team of 4 on **SkillMatch**, my final-year major project: adaptive interview practice + job fair matching
 - ☁️ Building **Cloud & DevOps** projects with **AWS, Docker and GitHub Actions**, like **CloudCost Sentinel**
 - ☕ Building backend systems in **Java & Spring Boot**, like **QueueForge**
 - 🧠 Solving **DSA in C++** every day
@@ -35,6 +35,23 @@ I'm a final-year **Computer Science** student who loves turning ideas into produ
 
 <table>
 <tr>
+<td width="50%" valign="top" align="center">
+
+### 🎓 SkillMatch
+<sub>Final-year major project · Team lead</sub>
+
+An **adaptive practice queue** (max-heap) that serves your weakest topic first, plus **stable matching** (Gale-Shapley style) that seats students at job fair booths. I built the **matching backend**.
+
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+
+<br/><br/>
+
+[**View code →**](https://github.com/urvashikashyap16/SkillMatch)
+
+</td>
 <td width="50%" valign="top" align="center">
 
 ### 💸 CloudCost Sentinel
@@ -53,6 +70,8 @@ Finds **5 types of wasted AWS spend**, ranks them by monthly cost and cleans up 
 [**View code →**](https://github.com/urvashikashyap16/cloudcost-sentinel)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top" align="center">
 
 ### ⚙️ QueueForge
@@ -72,8 +91,6 @@ A mini **Sidekiq / SQS**: safe concurrent workers, **automatic retries**, dead-l
 [**View code →**](https://github.com/urvashikashyap16/queueforge)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top" align="center">
 
 ### 🎯 AI Interview Prep
@@ -90,6 +107,8 @@ Practice interviews with **AI-generated questions** and get every answer **score
 [**View code →**](https://github.com/urvashikashyap16/ai-interview-prep)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top" align="center">
 
 ### 🌸 Petal & Bow
@@ -107,9 +126,7 @@ A complete **storefront + admin dashboard** with 49 products, live search, cart,
 [**View code →**](https://github.com/urvashikashyap16/petal-and-bow)
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 
 ### 🧙 HireWizard
 <sub>Job search automation</sub>
