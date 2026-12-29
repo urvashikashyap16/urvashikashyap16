@@ -1,5 +1,5 @@
 <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:FF6FB5,50:C86BFA,100:7F5AF0&height=260&section=header&text=Hi,%20I'm%20Urvashi%20✨&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=MERN%20Stack%20%2F%20Full-Stack%20Developer%20·%20Software%20Engineer%20·%20Cloud%20%26%20DevOps&descAlignY=64&descSize=19" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6FB5,50:C86BFA,100:7F5AF0&height=260&section=header&text=Hi,%20I'm%20Urvashi%20✨&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=MERN%20Stack%20%2F%20Full-Stack%20Developer%20·%20Software%20Engineer%20·%20Cloud%20and%20DevOps&descAlignY=58&descSize=19" width="100%"/>
 
 <div align="center">
 
@@ -19,10 +19,6 @@
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
 ## 🌸 About Me
 
-<table>
-<tr>
-<td width="60%" valign="top">
-
 I'm a final-year **Computer Science** student who loves turning ideas into products that run, not just tutorials. I've built an **AI interview coach**, a full **MERN e-commerce store**, and an **AWS cost scanner** that finds wasted cloud spend.
 
 - 💼 Interned as a **Software Engineer at Marrymo**, building a React Native app
@@ -31,15 +27,6 @@ I'm a final-year **Computer Science** student who loves turning ideas into produ
 - ☕ Building backend systems in **Java & Spring Boot**, like **QueueForge**
 - 🧠 Solving **DSA in C++** every day
 - 🏅 **AWS Academy** Cloud Foundations & Cloud Security Foundations
-
-</td>
-<td width="40%" align="center" valign="middle">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=urvashikashyap16&layout=donut&theme=radical&hide_border=true&bg_color=00000000&title_color=E879F9&text_color=c9d1d9&langs_count=6" width="100%"/>
-
-</td>
-</tr>
-</table>
 
 <br/>
 
@@ -165,7 +152,6 @@ Scrapes **3 job portals** into one dashboard with filters and deduplication, cut
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=urvashikashyap16&show_icons=true&theme=radical&hide_border=true&border_radius=14&include_all_commits=true&count_private=true&title_color=E879F9&icon_color=FF6FB5" />
 <img height="165" src="https://streak-stats.demolab.com?user=urvashikashyap16&theme=radical&hide_border=true&border_radius=14&ring=E879F9&fire=FF6FB5&currStreakLabel=E879F9" />
 
 </div>
